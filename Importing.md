@@ -5,7 +5,7 @@ Someday, it'll be configurable, but right now, the importing page has 5 presets.
 `>10% profit and >100000 daily value`
 
 
-**narrow* 
+**narrow**
 `>20%, >1000000 daily value, and less than 4 days of stock`
 
 
