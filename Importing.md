@@ -9,7 +9,7 @@ Someday, it'll be configurable, but right now, the importing page has 5 presets.
 >20%, >1000000 daily value, and less than 4 days of stock
 
 
-**low stock*
+**low stock**
 anything with < 1 day of stock
 
 
