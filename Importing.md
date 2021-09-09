@@ -2,19 +2,19 @@ Someday, it'll be configurable, but right now, the importing page has 5 presets.
 
 
 **Broad** 
->10% profit and >100000 daily value
+`>10% profit and >100000 daily value`
 
 
 **narrow* 
->20%, >1000000 daily value, and less than 4 days of stock
+`>20%, >1000000 daily value, and less than 4 days of stock`
 
 
 **low stock**
-anything with < 1 day of stock
+`anything with < 1 day of stock`
 
 
 **margin**
-anything > 40% margin
+`anything > 40% margin`
 
 
 **goonmetrics** 
