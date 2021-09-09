@@ -8,10 +8,10 @@
 
 Example:
 
-You last bought crack for 10k isk
-To get a 5% profit, you need to sell it for 12k isk  (profit includes shipping, tax, broker fee so it's more than 1.05 * price)
-Check station to see if there are orders lower than 12k
-If not, suggest it
+* You last bought crack for 10k isk
+* To get a 5% profit, you need to sell it for 12k isk  (profit includes shipping, tax, broker fee so it's more than 1.05 * price)
+* Check station to see if there are orders lower than 12k
+  * If not, suggest it
 
 ## Orders to relist
 
@@ -27,6 +27,8 @@ Example:
 * There are 2 orders below yours, 20@14k and 30@13k
 * Daily volume is 50
 * If we can make a 10% profit, we do suggest to relist the item
+
+Example 2:
 
 * You're selling crack at 15k
 * There are 2 orders below yours, 20@14k and 30@13k
