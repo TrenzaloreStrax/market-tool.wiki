@@ -1,4 +1,4 @@
-Welcome to the market-tool wiki!
+# Documentation
 
 [Privacy](Privacy)
 
