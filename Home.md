@@ -8,8 +8,6 @@ Welcome to the market-tool wiki!
 
 # How to get it
 
-# How to get it
-
 For the desktop version, head over to the releases page and grab the latest eve-market-track-win32-x64.zip file.
 
 https://github.com/TrenzaloreStrax/market-tool/releases/
