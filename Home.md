@@ -19,3 +19,13 @@ infect your PC with malware, so go ahead and allow that, or don't, I don't care.
 For the web version, head over to:
 
 https://eve-market.shittywebapp.com/
+
+# FAQ
+
+q: Why store the data in the browser?
+a: I'd like to say privacy, but real answer is I'm lazy and originally intended to just have the desktop version.
+
+
+
+q: Where's the source?
+a: Not distributing it right now.
